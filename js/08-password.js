@@ -10,13 +10,18 @@
 */
 
 // # Fase di preparazione
+let tentativiRimasti= 3;
+const password = "segreta26";
+let tentativo = "";
+while (tentativo != password && tentativiRimasti > 0) {
+    tentativo = prompt("Inserisci password");
+  tentativiRimasti-= 1;
+  if (tentativo != password) {
+        console.log("Password errata. Tentativi rimasti: " + tentativiRimasti);
+  }
 
-
-// # Fase di raccolta dati
-
-
-// # Fase di elaborazione
-
-
-// # Fase di output
-
+}
+if (tentativo == password) {
+  alert("Benvenuto");
+} else {
+  alert("Bloccato");}
