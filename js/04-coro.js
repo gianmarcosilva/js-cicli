@@ -11,12 +11,17 @@
 
 // # Fase di preparazione
 
+let parola = prompt("Parola del coro");
+let ripetizione = prompt("Quante volte vuoi ripeterla?");
+ripetizione = parseInt(ripetizione);
+let ripetitore = "";
 
 // # Fase di raccolta dati
-
-
-// # Fase di elaborazione
-
+for (let i = 1; i <= ripetizione; i++) {
+  console.log(i + " · " + parola);
+  ripetitore += parola;
+  ripetitore += " ";
+}
 
 // # Fase di output
-
+alert(ripetitore);
