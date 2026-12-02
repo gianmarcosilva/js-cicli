@@ -10,13 +10,15 @@
 */
 
 // # Fase di preparazione
+let piano = prompt("A che piano vuoi andare?")
+piano = parseInt(piano);
+if (isNaN(piano) || piano < 0) {
+  alert("Piano non valido");
+} else {
+  for (let i = 0; i <= piano; i++) {
+    console.log("Piano " + i);
+  }
 
-
-// # Fase di raccolta dati
-
-
-// # Fase di elaborazione
-
-
-// # Fase di output
-
+  //# Fase di output
+  alert("Sei arrivato al piano " + piano);
+}
