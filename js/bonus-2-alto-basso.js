@@ -11,12 +11,22 @@
 
 // # Fase di preparazione
 
-
-// # Fase di raccolta dati
-
-
-// # Fase di elaborazione
-
-
-// # Fase di output
+let numero = Math.floor(Math.random() * 100) + 1;;
+let numeroTentativi = 0;
+let tentativo = prompt("inserisci numero");
+tentativo = parseInt(tentativo);
+nTentativi += 1;
+while (tentativo != numero) {
+  if (isNaN(tentativo)) {
+    console.log("Scrivi un numero da 1 a 100");
+  } else if (tentativo > numero) {
+    console.log("Troppo alto")
+  } else if (tentativo < numero) {
+    console.log("Troppo basso")
+  }
+  tentativo = prompt("inserisci numero");
+  tentativo = parseInt(tentativo);
+  nTentativi += 1;
+}
+alert("Indovinato in " + numeroTentativi + " tentativi!");
 
