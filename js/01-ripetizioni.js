@@ -3,20 +3,16 @@
 
 /*
   STEPS
-  1 -
-  2 -
-  3 -
-  4 -
+  1 -in palestra l'esercizio va fatto 10 volte.
+  2 -Stampa in console una riga per ogni ripetizione
+  3 -da `Ripetizione 1` a `Ripetizione 10`.
+  4 -Alla fine, una volta sola, `Serie finita!`.
 */
 
 // # Fase di preparazione
-
-
-// # Fase di raccolta dati
-
-
-// # Fase di elaborazione
-
+for (let i= 1; i<= 10; i++) {
+  console.log("ripetezione" + i);
+}
 
 // # Fase di output
-
+console.log("Serie finita!");
