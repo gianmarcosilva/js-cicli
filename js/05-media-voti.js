@@ -11,12 +11,17 @@
 
 // # Fase di preparazione
 
-
-// # Fase di raccolta dati
-
-
-// # Fase di elaborazione
-
-
-// # Fase di output
-
+let quantita = prompt("Quanti voti hai preso?");
+quantita = parseInt(quantita);
+let accumulatore = 0;
+if (isNaN(quantita) || quantita < 1) {
+  alert("Nessun voto da calcolare")
+} else {
+  for (let i = 1; i <= quantita; i++) {
+    let voto = prompt("voto " + i + " di " + quantita);
+    voto = parseInt(voto);
+    accumulatore += voto;
+  }
+  let media = accumulatore / quantita;
+  alert("Media: " + media.toFixed(1));
+}
