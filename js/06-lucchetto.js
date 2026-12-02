@@ -11,12 +11,15 @@
 
 // # Fase di preparazione
 
+let combinazione;
 
-// # Fase di raccolta dati
+do {
+  combinazione = prompt("Inserisci la combinazione");
 
+  if (combinazione !== "482") {
+    console.log("Combinazione sbagliata, riprova");
+  }
+} while (combinazione !== "482");
 
-// # Fase di elaborazione
-
-
-// # Fase di output
+alert("Lucchetto aperto!");
 
