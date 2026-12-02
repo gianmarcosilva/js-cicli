@@ -13,10 +13,12 @@
 
 
 // # Fase di raccolta dati
-
+let prezzo = prompt("Quanto costa un biglietto?");
+prezzo = parseInt(prezzo);
 
 // # Fase di elaborazione
-
+for (let i = 1; i <= 10; i++) {
+  console.log("Quantità " + i + ": " + (prezzo * i) + " €");
+}
 
 // # Fase di output
-
