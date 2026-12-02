@@ -11,12 +11,13 @@
 
 // # Fase di preparazione
 
+const codice = 482;
+let tentativo = "";
 
-// # Fase di raccolta dati
-
-
-// # Fase di elaborazione
-
-
-// # Fase di output
-
+while (tentativo != codice) {
+  tentativo = prompt("sblocca lucchetto")
+  if (tentativo != codice) {
+    console.log("Combinazione sbagliata, riprova");
+  }
+}
+alert("Lucchetto aperto!");
